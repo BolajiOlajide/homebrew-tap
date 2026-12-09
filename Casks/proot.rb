@@ -1,6 +1,6 @@
 cask "proot" do
-  version "0.0.3"
-  sha256 "d9defdcceca8e0112e6d11eec00f8d36c9432fe76bf43204ead8e236a9114895"
+  version "0.0.4"
+  sha256 "bf2640a60f39851648779b2ae061916a704813c46c31262599977b174ee3769d"
 
   url "https://github.com/BolajiOlajide/proot-releases/releases/download/v#{version}/Proot-#{version}.dmg",
       verified: "github.com/BolajiOlajide/proot-releases/"
